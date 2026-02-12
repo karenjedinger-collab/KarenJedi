@@ -1,0 +1,1418 @@
+[
+  {
+    "id": "Akash David Hargoon Samtani Bassarmal",
+    "nombre": "Akash David Hargoon Samtani Bassarmal",
+    "cargo": "Gerente de Canales Digitales",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Alberto Carlos Riquelme Santos",
+    "nombre": "Alberto Carlos Riquelme Santos",
+    "cargo": "DISTRICT  STORE MANAGER",
+    "id_jefatura": "FRANCISCO JAVIER SUMONTE"
+  },
+  {
+    "id": "Alejandro Alberto Alvarez Gutierrez",
+    "nombre": "Alejandro Alberto Alvarez Gutierrez",
+    "cargo": "FIELD ACCOUNT MANAGER",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Alexis Enrique Alonso Guajardo",
+    "nombre": "Alexis Enrique Alonso Guajardo",
+    "cargo": "OPERARIO GRUA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Alexis Omar Pero Vera",
+    "nombre": "Alexis Omar Pero Vera",
+    "cargo": "VISUAL",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Alfredo Carafi Echeverria",
+    "nombre": "Alfredo Carafi Echeverria",
+    "cargo": "GERENTE RETAIL",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Almendra Ignacia Rodriguez Caballeria",
+    "nombre": "Almendra Ignacia Rodriguez Caballeria",
+    "cargo": "Planner Comercial",
+    "id_jefatura": "HUGO JAVIER BAHAMÓNDEZ"
+  },
+  {
+    "id": "Alonso Eduardo Vásquez Garrido",
+    "nombre": "Alonso Eduardo Vásquez Garrido",
+    "cargo": "DESARROLLADOR",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Ana Daniela Davila Villalobos",
+    "nombre": "Ana Daniela Davila Villalobos",
+    "cargo": "COORDINADORA COMPRAS",
+    "id_jefatura": "HUGO JAVIER BAHAMÓNDEZ"
+  },
+  {
+    "id": "Ana Estefania Torres Martinez",
+    "nombre": "Ana Estefania Torres Martinez",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Angelo Marcelo Gangas Matus",
+    "nombre": "Angelo Marcelo Gangas Matus",
+    "cargo": "ADMINISTRATIVO LOGISTICO",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Antonio Marcos Nahuelhuen Aguayo",
+    "nombre": "Antonio Marcos Nahuelhuen Aguayo",
+    "cargo": "SUPERVISOR DE DESP Y REC. DEVU",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Aracely Andrea Espinoza González",
+    "nombre": "Aracely Andrea Espinoza González",
+    "cargo": "PROMOTOR (A) PART-TIME",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Asdribel Fabiana Bellorin Azocar",
+    "nombre": "Asdribel Fabiana Bellorin Azocar",
+    "cargo": "Jefe de Soporte y Operación T.I.",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Ayling Yessenia Perez Castro",
+    "nombre": "Ayling Yessenia Perez Castro",
+    "cargo": "ANALISTA DE REMUNERACIONES",
+    "id_jefatura": "GLADYS REBECA FICA"
+  },
+  {
+    "id": "Bastian Jose Luis Gutierrez Araya",
+    "nombre": "Bastian Jose Luis Gutierrez Araya",
+    "cargo": "IT SUPPORT",
+    "id_jefatura": "ASDRIBEL FABIANA BELLORIN"
+  },
+  {
+    "id": "Betsabet Deborah Yomier Yomier",
+    "nombre": "Betsabet Deborah Yomier Yomier",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Camila Paz Prussing Millar",
+    "nombre": "Camila Paz Prussing Millar",
+    "cargo": "PRODUCT MANAGER SR.",
+    "id_jefatura": "GIANFRANCO GATTINI"
+  },
+  {
+    "id": "Carlos Antonio Matias Walker Barrientos",
+    "nombre": "Carlos Antonio Matias Walker Barrientos",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Carlos Enrique Balvoa Troncoso",
+    "nombre": "Carlos Enrique Balvoa Troncoso",
+    "cargo": "Jefe de Seguridad y Contro de Inventario",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Carlos Enrique Valenzuela Fernandez",
+    "nombre": "Carlos Enrique Valenzuela Fernandez",
+    "cargo": "CONTROL GESTION/PRESUPUESTO",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Carlos Patricio Ortega Molina",
+    "nombre": "Carlos Patricio Ortega Molina",
+    "cargo": "ADMVO.DE AGENDAM.Y DISTRIBUC.",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Carolina Andrea González Contreras",
+    "nombre": "Carolina Andrea González Contreras",
+    "cargo": "ANALISTA COMEX",
+    "id_jefatura": "JAIME ANDRES VEJAR"
+  },
+  {
+    "id": "Catalina Andrea Cubillos Espinoza",
+    "nombre": "Catalina Andrea Cubillos Espinoza",
+    "cargo": "FOTOGRAFO Y EDITOR",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Caterina Monserrat Villarroel Zúñiga",
+    "nombre": "Caterina Monserrat Villarroel Zúñiga",
+    "cargo": "DISEÑADORA DE CALZADO",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Catherine Luzmira Burgos Gonzalez",
+    "nombre": "Catherine Luzmira Burgos Gonzalez",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Claudio Enrique Pujado Huircan",
+    "nombre": "Claudio Enrique Pujado Huircan",
+    "cargo": "JEFE INVENTARIO",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Constanza Antonia Garrido Undurraga",
+    "nombre": "Constanza Antonia Garrido Undurraga",
+    "cargo": "ADMINISTRATIVA SAC",
+    "id_jefatura": "ÍTALO EDUARDO ADASME"
+  },
+  {
+    "id": "Constanza Belen Vera Pasmiño",
+    "nombre": "Constanza Belen Vera Pasmiño",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Cristel Nielsen Eti Berrocal Giraldo",
+    "nombre": "Cristel Nielsen Eti Berrocal Giraldo",
+    "cargo": "ENCARGADO ANALISIS",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Cristobal Campos Pascual",
+    "nombre": "Cristobal Campos Pascual",
+    "cargo": "BRAND MANAGER HAKA",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Cristobal Fernando Amor Nuñez",
+    "nombre": "Cristobal Fernando Amor Nuñez",
+    "cargo": "Director de Arte Lippi/Haka",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Daina Yarina Araya Diaz",
+    "nombre": "Daina Yarina Araya Diaz",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Damaris Abigail Medina Salinas",
+    "nombre": "Damaris Abigail Medina Salinas",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Daniela Alejandra Jaramillo Jiménez",
+    "nombre": "Daniela Alejandra Jaramillo Jiménez",
+    "cargo": "ASISTENTE CONTABLE",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Daniela Valeska Plaza Morales",
+    "nombre": "Daniela Valeska Plaza Morales",
+    "cargo": "COORDINADORA DE VISUAL",
+    "id_jefatura": "ALFREDO CARAFI"
+  },
+  {
+    "id": "Dayel Bravo Quiroga",
+    "nombre": "Dayel Bravo Quiroga",
+    "cargo": "LIDER DE ÁREA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Denisse Joan Canales Ruiz",
+    "nombre": "Denisse Joan Canales Ruiz",
+    "cargo": "DISEÑADORA SENIOR",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Diego Alamos Larraín",
+    "nombre": "Diego Alamos Larraín",
+    "cargo": "Field & Sports Manager",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Diego Andrés Mendoza Gutiérrez",
+    "nombre": "Diego Andrés Mendoza Gutiérrez",
+    "cargo": "ANALISTA SENIOR DE OPERACIONES LOGISTICAS E INVENTARIO",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Eduardo Miguel Nuñez Campusano",
+    "nombre": "Eduardo Miguel Nuñez Campusano",
+    "cargo": "OPERARIO DE BODEGA Y ASEO",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Eileen Andrea Cornejo Diaz",
+    "nombre": "Eileen Andrea Cornejo Diaz",
+    "cargo": "DISEÑADORA STAFF",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Elías Antonio Caba Mella",
+    "nombre": "Elías Antonio Caba Mella",
+    "cargo": "Subgerente Data Products y Analytics",
+    "id_jefatura": "NICOLAS SIMON CERONI"
+  },
+  {
+    "id": "Elierd Jazmin Gomez Friz",
+    "nombre": "Elierd Jazmin Gomez Friz",
+    "cargo": "OPERARIO PTL",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Eric Alberto Ubilla Nuñez",
+    "nombre": "Eric Alberto Ubilla Nuñez",
+    "cargo": "Administrador de Redes, Infraestructura y Ciberseguridad",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Erick Jose Truffi .",
+    "nombre": "Erick Jose Truffi .",
+    "cargo": "DISTRICT  STORE MANAGER",
+    "id_jefatura": "FRANCISCO JAVIER SUMONTE"
+  },
+  {
+    "id": "Esther Milagros Laverian Cachique",
+    "nombre": "Esther Milagros Laverian Cachique",
+    "cargo": "OPERARIO DE BODEGA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Fabiola Andrea Diaz Varela",
+    "nombre": "Fabiola Andrea Diaz Varela",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Fanny Cristina Millas Uribe",
+    "nombre": "Fanny Cristina Millas Uribe",
+    "cargo": "OPERARIO DE BODEGA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Felipe Eduardo Tellechea Garcia",
+    "nombre": "Felipe Eduardo Tellechea Garcia",
+    "cargo": "GERENTE GENERAL",
+    "id_jefatura": null
+  },
+  {
+    "id": "Felipe Esteban Miranda Tapia",
+    "nombre": "Felipe Esteban Miranda Tapia",
+    "cargo": "JEFE FULFILLMENT",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Felipe José Vergara Contreras",
+    "nombre": "Felipe José Vergara Contreras",
+    "cargo": "PRODUCT MANAGER CALZADO",
+    "id_jefatura": "REIMUNDO LUCAS IÑIGUEZ"
+  },
+  {
+    "id": "Francisca Ester Arias Perez",
+    "nombre": "Francisca Ester Arias Perez",
+    "cargo": "ANALISTA DE TESORERIA Y COMEX",
+    "id_jefatura": "HECTOR ORLANDO ERAZO"
+  },
+  {
+    "id": "Francisca Isabel Hidalgo Coll",
+    "nombre": "Francisca Isabel Hidalgo Coll",
+    "cargo": "DISEÑADORA SENIOR",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Francisco Javier Sumonte Cerda",
+    "nombre": "Francisco Javier Sumonte Cerda",
+    "cargo": "Subgerente Operaciones Tiendas",
+    "id_jefatura": "ALFREDO CARAFI"
+  },
+  {
+    "id": "Francisco Javier Riveros Carrasco",
+    "nombre": "Francisco Javier Riveros Carrasco",
+    "cargo": "VENTAS INSTITUCIONALES",
+    "id_jefatura": "ALEJANDRO ALBERTO ALVAREZ"
+  },
+  {
+    "id": "Freddy Alberto Celis Vidal",
+    "nombre": "Freddy Alberto Celis Vidal",
+    "cargo": "JEFE DE OPERACIONES",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Gerardo Mauricio Tenorio Henriquez",
+    "nombre": "Gerardo Mauricio Tenorio Henriquez",
+    "cargo": "DISTRICT  STORE MANAGER",
+    "id_jefatura": "FRANCISCO JAVIER SUMONTE"
+  },
+  {
+    "id": "Gianfranco Gattini Zenteno",
+    "nombre": "Gianfranco Gattini Zenteno",
+    "cargo": "BRAND MANAGER HAKA HONU",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Gladys Rebeca Fica Osses",
+    "nombre": "Gladys Rebeca Fica Osses",
+    "cargo": "JEFA DE PERSONAL",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Gonzalo Ignacio Zamora Vergara",
+    "nombre": "Gonzalo Ignacio Zamora Vergara",
+    "cargo": "DISEÑADOR SENIOR CALZADO",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Hector Jesus Contreras Chavez",
+    "nombre": "Hector Jesus Contreras Chavez",
+    "cargo": "FIELD ACCOUNT MANAGER",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Hector Orlando Erazo Gonzalez",
+    "nombre": "Hector Orlando Erazo Gonzalez",
+    "cargo": "TESORERO",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Hilda Analia Diaz Diaz",
+    "nombre": "Hilda Analia Diaz Diaz",
+    "cargo": "DISTRICT  STORE MANAGER",
+    "id_jefatura": "FRANCISCO JAVIER SUMONTE"
+  },
+  {
+    "id": "Hugo Javier Bahamóndez Neira",
+    "nombre": "Hugo Javier Bahamóndez Neira",
+    "cargo": "GERENTE DE PLANIFICACION Y CONTROL DE GESTION",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Ignacio Agustin Burgos Arriagada",
+    "nombre": "Ignacio Agustin Burgos Arriagada",
+    "cargo": "OPERARIO DE BODEGA",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Isidora Antonia Cofré Zacarías",
+    "nombre": "Isidora Antonia Cofré Zacarías",
+    "cargo": "KEY ACCOUNT MANAGER",
+    "id_jefatura": "REIMUNDO LUCAS IÑIGUEZ"
+  },
+  {
+    "id": "Isidora Belén Cisternas Bórquez",
+    "nombre": "Isidora Belén Cisternas Bórquez",
+    "cargo": "Coordinador de Visual - Interino",
+    "id_jefatura": "ALFREDO CARAFI"
+  },
+  {
+    "id": "Jaime Andres Vejar Gutierrez",
+    "nombre": "Jaime Andres Vejar Gutierrez",
+    "cargo": "ENCARGADO DE COMEX",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Javiera Anaís Tapia Sánchez",
+    "nombre": "Javiera Anaís Tapia Sánchez",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Jennifer Carolina Salazar Cubillos",
+    "nombre": "Jennifer Carolina Salazar Cubillos",
+    "cargo": "ASISTENTE SAC",
+    "id_jefatura": "ÍTALO EDUARDO ADASME"
+  },
+  {
+    "id": "Jessica Margarita Sufan Reyes",
+    "nombre": "Jessica Margarita Sufan Reyes",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Jesus Gerardo Herrera Espuña",
+    "nombre": "Jesus Gerardo Herrera Espuña",
+    "cargo": "DISEÑADOR CALZADO JUNIOR",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Joan Alejandro Alvarez Pino",
+    "nombre": "Joan Alejandro Alvarez Pino",
+    "cargo": "LIDER PKG",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Joaquin Andres Osorio Saguas",
+    "nombre": "Joaquin Andres Osorio Saguas",
+    "cargo": "Analista de Operaciones",
+    "id_jefatura": "FRANCISCO JAVIER SUMONTE"
+  },
+  {
+    "id": "Johan Alejandro Rivera Casanga",
+    "nombre": "Johan Alejandro Rivera Casanga",
+    "cargo": "DEVELOPER",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Jonathan Mathew Martinich Mundy",
+    "nombre": "Jonathan Mathew Martinich Mundy",
+    "cargo": "DIRECTOR DE ARTE MARKETING HAKA HONU",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Jorge Andres Soto Martin",
+    "nombre": "Jorge Andres Soto Martin",
+    "cargo": "SUPERVISOR LIDER",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Jorge Ricardo Alvarez Vera",
+    "nombre": "Jorge Ricardo Alvarez Vera",
+    "cargo": "LIDER DE ALMACENAMIENTO",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Jose Domingo Proust Leefhelm",
+    "nombre": "Jose Domingo Proust Leefhelm",
+    "cargo": "Product Manager Senior",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Jose Domingo Cheyre Moraga",
+    "nombre": "Jose Domingo Cheyre Moraga",
+    "cargo": "Jefe de Marketing",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Jose Enrique Riffo Gutierrez",
+    "nombre": "Jose Enrique Riffo Gutierrez",
+    "cargo": "ASISTENTE DE PACKING",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Jose Ignacio Saavedra Perez de arce",
+    "nombre": "Jose Ignacio Saavedra Perez de arce",
+    "cargo": "COORDINADOR DE PROYECTOS VISUAL MERCHANDISING,",
+    "id_jefatura": "MANUELA ISIDORA ARANDA"
+  },
+  {
+    "id": "Jose Miguel Salcedo Herrera",
+    "nombre": "Jose Miguel Salcedo Herrera",
+    "cargo": "GERENTE LOGISTICA",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Juan Francisco Abarca Carter",
+    "nombre": "Juan Francisco Abarca Carter",
+    "cargo": "Gerente de Contabilidad",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Juan Ruben Alvarez Chavez",
+    "nombre": "Juan Ruben Alvarez Chavez",
+    "cargo": "OPERARIO DE BODEGA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Julio Cesar Arteaga Aldana",
+    "nombre": "Julio Cesar Arteaga Aldana",
+    "cargo": "DESPACHADOR",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Julio Manuel Ortiz Gonzalez",
+    "nombre": "Julio Manuel Ortiz Gonzalez",
+    "cargo": "JEFE INBOUD",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Karelis Yohanna Duran Fuentes",
+    "nombre": "Karelis Yohanna Duran Fuentes",
+    "cargo": "GESTOR COMERCIAL PARIS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Karen Fernanda Jedinger Riera",
+    "nombre": "Karen Fernanda Jedinger Riera",
+    "cargo": "Subgerente D.O",
+    "id_jefatura": "ALFREDO CARAFI"
+  },
+  {
+    "id": "Kathalina Ignacia Alarcon Lopez",
+    "nombre": "Kathalina Ignacia Alarcon Lopez",
+    "cargo": "OPERARIO DE BODEGA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Katiuska Natividad Carrion Aroni",
+    "nombre": "Katiuska Natividad Carrion Aroni",
+    "cargo": "OPERARIO DE BODEGA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Leslie Andrea Millan Carmona",
+    "nombre": "Leslie Andrea Millan Carmona",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Liliana Angelica Punoñanco Veas",
+    "nombre": "Liliana Angelica Punoñanco Veas",
+    "cargo": "DISTRICT  STORE MANAGER",
+    "id_jefatura": "FRANCISCO JAVIER SUMONTE"
+  },
+  {
+    "id": "Lissette Marjorie Castro Martinez",
+    "nombre": "Lissette Marjorie Castro Martinez",
+    "cargo": "OPERARIO SORTING",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Luis Antonio Contreras Benavides",
+    "nombre": "Luis Antonio Contreras Benavides",
+    "cargo": "DISTRICT  STORE MANAGER",
+    "id_jefatura": "FRANCISCO JAVIER SUMONTE"
+  },
+  {
+    "id": "Macarena Paz Hernandez Saavedra",
+    "nombre": "Macarena Paz Hernandez Saavedra",
+    "cargo": "Human resources business partner",
+    "id_jefatura": "KAREN FERNANDA JEDINGER"
+  },
+  {
+    "id": "Macarena Paz Vera Perez",
+    "nombre": "Macarena Paz Vera Perez",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Macarena Soledad Delgado Solis",
+    "nombre": "Macarena Soledad Delgado Solis",
+    "cargo": "HEAD DESIGNER",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Makarena Alejandra Caibul Caibul",
+    "nombre": "Makarena Alejandra Caibul Caibul",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Manuela Isidora Aranda Bravo",
+    "nombre": "Manuela Isidora Aranda Bravo",
+    "cargo": "Subgerente Visual Merchandising",
+    "id_jefatura": "ALFREDO CARAFI"
+  },
+  {
+    "id": "Manuel Fernando Fuenzalida Jara",
+    "nombre": "Manuel Fernando Fuenzalida Jara",
+    "cargo": "SUPERVISOR LIDER",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Marcela Alejandra Roman Matus",
+    "nombre": "Marcela Alejandra Roman Matus",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Marcela Audomira Diaz Caroca",
+    "nombre": "Marcela Audomira Diaz Caroca",
+    "cargo": "ASISTENTE ADMINISTRATIVO",
+    "id_jefatura": "CARLOS ENRIQUE VALENZUELA"
+  },
+  {
+    "id": "Marcelo Rodrigo Cheuquepán Pichinao",
+    "nombre": "Marcelo Rodrigo Cheuquepán Pichinao",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Marcos Guillermo Morillo Roque",
+    "nombre": "Marcos Guillermo Morillo Roque",
+    "cargo": "LIDER PKG",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "María Elena Ortega Ulloa",
+    "nombre": "María Elena Ortega Ulloa",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "María Eugenia Salinas Manqueo",
+    "nombre": "María Eugenia Salinas Manqueo",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Mario Rodolfo Alfredo Salazar Vásquez",
+    "nombre": "Mario Rodolfo Alfredo Salazar Vásquez",
+    "cargo": "Analista JR de inventario",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Matías Alejandro Saavedra Díaz",
+    "nombre": "Matías Alejandro Saavedra Díaz",
+    "cargo": "Coodinador de FAM",
+    "id_jefatura": "ALEJANDRO ALBERTO ALVAREZ"
+  },
+  {
+    "id": "Matías Ignacio Baquedano Doña",
+    "nombre": "Matías Ignacio Baquedano Doña",
+    "cargo": "KAREN FERNANDA JEDINGER",
+    "id_jefatura": "18022496-3"
+  },
+  {
+    "id": "Maycol Alexander Sánchez Hinojosa",
+    "nombre": "Maycol Alexander Sánchez Hinojosa",
+    "cargo": "Developer jr",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Miguel Angel Lamadrid López",
+    "nombre": "Miguel Angel Lamadrid López",
+    "cargo": "ANALISTA SENIOR DE INVENTARIO LOGISTICA",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Miguel Emanuel Guzman Gutierrez",
+    "nombre": "Miguel Emanuel Guzman Gutierrez",
+    "cargo": "OPERARIO DE BODEGA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Natali Paola Salazar Moraga",
+    "nombre": "Natali Paola Salazar Moraga",
+    "cargo": "LIDER ECOMMERCE",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Nicolas Simon Ceroni Perisic",
+    "nombre": "Nicolas Simon Ceroni Perisic",
+    "cargo": "Gerente de Tecnología de la Inf.",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Nicole Estefany Santibañez Castro",
+    "nombre": "Nicole Estefany Santibañez Castro",
+    "cargo": "OPERARIO PTL",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Nicole Isabel Del Carmen Nuñez Veliz",
+    "nombre": "Nicole Isabel Del Carmen Nuñez Veliz",
+    "cargo": "KEY ACCOUNT MANAGER",
+    "id_jefatura": "GIANFRANCO GATTINI"
+  },
+  {
+    "id": "Oscar Felipe Treskow Henríquez",
+    "nombre": "Oscar Felipe Treskow Henríquez",
+    "cargo": "DEVELOPER TRAINEE",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Pablo Gaete Grove",
+    "nombre": "Pablo Gaete Grove",
+    "cargo": "Gerente de Negocios",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Paola De Las Mercede Guerrero Mendoza",
+    "nombre": "Paola De Las Mercede Guerrero Mendoza",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Paula Camila López Jullian",
+    "nombre": "Paula Camila López Jullian",
+    "cargo": "CONTENT MANAGER",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Pedro Alexis Sanhueza Urra",
+    "nombre": "Pedro Alexis Sanhueza Urra",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Pedro Enrique Borroni Moreno",
+    "nombre": "Pedro Enrique Borroni Moreno",
+    "cargo": "Desarrollador Jr.",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Pilar Angélica Izquierdo Arratia",
+    "nombre": "Pilar Angélica Izquierdo Arratia",
+    "cargo": "DISEÑADORA DE ACCESORIOS Y EQUIPAMIENTO",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Rafael Vielva Fernandez",
+    "nombre": "Rafael Vielva Fernandez",
+    "cargo": "CONSULTOR",
+    "id_jefatura": null
+  },
+  {
+    "id": "Raimundo Caulier Cristi",
+    "nombre": "Raimundo Caulier Cristi",
+    "cargo": "PRODUCT MANAGER SR.",
+    "id_jefatura": "GIANFRANCO GATTINI"
+  },
+  {
+    "id": "Reimundo Lucas Iñiguez Laso",
+    "nombre": "Reimundo Lucas Iñiguez Laso",
+    "cargo": "BRAND MANAGER LIPPI",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Ricardo Enrique Rojas Gonzalez",
+    "nombre": "Ricardo Enrique Rojas Gonzalez",
+    "cargo": "GERENTE COMERCIAL",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Ruth Mariana Jara Villarroel",
+    "nombre": "Ruth Mariana Jara Villarroel",
+    "cargo": "GESTOR COMERCIAL PARIS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Sara Lydia Lopez Luco",
+    "nombre": "Sara Lydia Lopez Luco",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Scarlett Danae Guerrero Catalan",
+    "nombre": "Scarlett Danae Guerrero Catalan",
+    "cargo": "ENCARGADA ECOMMERCE LOG.",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Sergio Rene Meza Aguilera",
+    "nombre": "Sergio Rene Meza Aguilera",
+    "cargo": "DESPACHADOR",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Silvia Diaz Arredondo",
+    "nombre": "Silvia Diaz Arredondo",
+    "cargo": "LIDER PTL",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Tamara Constanza Del Carmen Cordova Gomez",
+    "nombre": "Tamara Constanza Del Carmen Cordova Gomez",
+    "cargo": "Asistente de Contabilidad",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Tamara Yohana Farfán Quidiante",
+    "nombre": "Tamara Yohana Farfán Quidiante",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Ulises Jesus Andrades Acosta",
+    "nombre": "Ulises Jesus Andrades Acosta",
+    "cargo": "PRODUCT OWNER MARKETPLACE.",
+    "id_jefatura": "AKASH DAVID HARGOON SAMTANI"
+  },
+  {
+    "id": "Valentina Pilar Tapia Marin",
+    "nombre": "Valentina Pilar Tapia Marin",
+    "cargo": "FOTOGRAFO Y EDITOR",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Vanessa Noemi Aros Arredondo",
+    "nombre": "Vanessa Noemi Aros Arredondo",
+    "cargo": "LIDER LOGISTICO INVERSA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Veronica Del Carmen Caniuqueo Sepulveda",
+    "nombre": "Veronica Del Carmen Caniuqueo Sepulveda",
+    "cargo": "OPERARIO DE BODEGA",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Veronica Margarita Saldivia Azua",
+    "nombre": "Veronica Margarita Saldivia Azua",
+    "cargo": "LIDER ADMINISTRATIVO SENIOR",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Vicente De tezanos pinto Leria",
+    "nombre": "Vicente De tezanos pinto Leria",
+    "cargo": "KAM",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Victor Hugo Castillo Salinas",
+    "nombre": "Victor Hugo Castillo Salinas",
+    "cargo": "EXPERTO EN PREV. DE RIESGOS",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Xiomi Xibelly Caro Campos",
+    "nombre": "Xiomi Xibelly Caro Campos",
+    "cargo": "OPERARIO PTL",
+    "id_jefatura": "FREDDY ALBERTO CELIS"
+  },
+  {
+    "id": "Yanitza Isabel Alegria Zapata",
+    "nombre": "Yanitza Isabel Alegria Zapata",
+    "cargo": "Servicios Generales",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Yaripza Carolina Contreras Luna",
+    "nombre": "Yaripza Carolina Contreras Luna",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Yarisma Estefania Camiruaga Saldías",
+    "nombre": "Yarisma Estefania Camiruaga Saldías",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Yasna Del Carmen Albornoz Díaz",
+    "nombre": "Yasna Del Carmen Albornoz Díaz",
+    "cargo": "PROMOTOR (A) PART-TIME",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Yeicker Jesus Mendez Ruzza",
+    "nombre": "Yeicker Jesus Mendez Ruzza",
+    "cargo": "ADMINISTRATIVO LOGISTICO",
+    "id_jefatura": "JOSE MIGUEL SALCEDO"
+  },
+  {
+    "id": "Yessica Andrea Luna Torres",
+    "nombre": "Yessica Andrea Luna Torres",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Yoseline Masiel Escobar Queupumil",
+    "nombre": "Yoseline Masiel Escobar Queupumil",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Zaira Angelica Moya Retamal",
+    "nombre": "Zaira Angelica Moya Retamal",
+    "cargo": "ANALISTA DE INVENTARIO",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Adolfo Orlando Molina Soto",
+    "nombre": "Adolfo Orlando Molina Soto",
+    "cargo": "CONTENT MANAGER",
+    "id_jefatura": "JOSE DOMINGO CHEYRE"
+  },
+  {
+    "id": "Aitor Xabier Zubelzu Hernández",
+    "nombre": "Aitor Xabier Zubelzu Hernández",
+    "cargo": "PAID MEDIA MANAGER",
+    "id_jefatura": "AKASH DAVID HARGOON SAMTANI"
+  },
+  {
+    "id": "Alan Carlos Medina Quiroga",
+    "nombre": "Alan Carlos Medina Quiroga",
+    "cargo": "Analista de Sistemas",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Alexis Antonio Morales Carrasco",
+    "nombre": "Alexis Antonio Morales Carrasco",
+    "cargo": "ADMINISTRATIVO SAC",
+    "id_jefatura": "ÍTALO EDUARDO ADASME"
+  },
+  {
+    "id": "Allan Patricio Astudillo Otto",
+    "nombre": "Allan Patricio Astudillo Otto",
+    "cargo": "Planner Comercial",
+    "id_jefatura": "HUGO JAVIER BAHAMÓNDEZ"
+  },
+  {
+    "id": "Angel Patricio Riquelme Hernández",
+    "nombre": "Angel Patricio Riquelme Hernández",
+    "cargo": "PROMOTOR (A) PART-TIME",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Antonia Anaís Peña Soto",
+    "nombre": "Antonia Anaís Peña Soto",
+    "cargo": "PROMOTOR (A) PART-TIME",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Antonia Paulina Velozo Castro",
+    "nombre": "Antonia Paulina Velozo Castro",
+    "cargo": "Diseñadora Grafica",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Antonia Paz Hidalgo Aliste",
+    "nombre": "Antonia Paz Hidalgo Aliste",
+    "cargo": "PROMOTOR (A) PART-TIME",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Arline Alexandra Serrano Retamal",
+    "nombre": "Arline Alexandra Serrano Retamal",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Bruno Zaquin Huilcán Ortega",
+    "nombre": "Bruno Zaquin Huilcán Ortega",
+    "cargo": "Encargado de Adquisiciones",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Carla Valentina Orellana Ramírez",
+    "nombre": "Carla Valentina Orellana Ramírez",
+    "cargo": "Sub Lider De Operarios de Inventario",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Carolina Andrea Naipayan Cáceres",
+    "nombre": "Carolina Andrea Naipayan Cáceres",
+    "cargo": "OPERARIO DE INVENTARIO",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Carolina Ester Cariola Pino",
+    "nombre": "Carolina Ester Cariola Pino",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Catalina Andrea Peña Salinas",
+    "nombre": "Catalina Andrea Peña Salinas",
+    "cargo": "Customer Experience Analyst",
+    "id_jefatura": "KAREN FERNANDA JEDINGER"
+  },
+  {
+    "id": "Catalina Belén Schonffeldt Pérez",
+    "nombre": "Catalina Belén Schonffeldt Pérez",
+    "cargo": "Diseñadora Grafica Lippi",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Catalina Eliana Carvajal Barros",
+    "nombre": "Catalina Eliana Carvajal Barros",
+    "cargo": "Diseñadora Visual Merchandising",
+    "id_jefatura": "ALFREDO CARAFI"
+  },
+  {
+    "id": "Cecilia Stephanie Navarrete Campos",
+    "nombre": "Cecilia Stephanie Navarrete Campos",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Clara Valenzuela Lowey",
+    "nombre": "Clara Valenzuela Lowey",
+    "cargo": "Graphic Designer",
+    "id_jefatura": "PAULA CAMILA LÓPEZ"
+  },
+  {
+    "id": "Claudia Shalom Tapia Quezada",
+    "nombre": "Claudia Shalom Tapia Quezada",
+    "cargo": "Operario de Inventario",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Cristóbal Alejandro Jiménez Roque",
+    "nombre": "Cristóbal Alejandro Jiménez Roque",
+    "cargo": "DISEÑADOR CALZADO JUNIOR",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Cristóbal Alejandro Cifuentes Rosales",
+    "nombre": "Cristóbal Alejandro Cifuentes Rosales",
+    "cargo": "Coordinador de Marketing",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Daniela Alejandra Henríquez Silva",
+    "nombre": "Daniela Alejandra Henríquez Silva",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Daniela Francisca Gómez Osorio",
+    "nombre": "Daniela Francisca Gómez Osorio",
+    "cargo": "Supervisor de visual merchandising Lippi",
+    "id_jefatura": "ALFREDO CARAFI"
+  },
+  {
+    "id": "Daniel Alejandro Rañileo Romero",
+    "nombre": "Daniel Alejandro Rañileo Romero",
+    "cargo": "ANALISTA CONTABLE",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "David Ives Klein Rivas",
+    "nombre": "David Ives Klein Rivas",
+    "cargo": "Arquitecto de Plataformas e Integraciones",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Demian Leon Durán Pizarro",
+    "nombre": "Demian Leon Durán Pizarro",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Diego Esteban Ortega García",
+    "nombre": "Diego Esteban Ortega García",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Diego Nicolás Moya Núñez",
+    "nombre": "Diego Nicolás Moya Núñez",
+    "cargo": "Analista de Operaciones Retail",
+    "id_jefatura": "FRANCISCO JAVIER SUMONTE"
+  },
+  {
+    "id": "Estefanía Nicole Rossel Gallardo",
+    "nombre": "Estefanía Nicole Rossel Gallardo",
+    "cargo": "ANALISTA CONTABLE",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Exequiel Santiago Torres Betancour",
+    "nombre": "Exequiel Santiago Torres Betancour",
+    "cargo": "PROMOTOR (A) PART-TIME",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Fabián Antonio Zelada Ovalle",
+    "nombre": "Fabián Antonio Zelada Ovalle",
+    "cargo": "Operario de Inventario",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Felipe Andres Cabezas Olivos",
+    "nombre": "Felipe Andres Cabezas Olivos",
+    "cargo": "Técnico en Mantenimiento General",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Francisca Jesús Ulloa Montero",
+    "nombre": "Francisca Jesús Ulloa Montero",
+    "cargo": "Content Manager Vulcano",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Francisca Paz Rojas Moyano",
+    "nombre": "Francisca Paz Rojas Moyano",
+    "cargo": "Analista de RR.HH",
+    "id_jefatura": "GLADYS REBECA FICA"
+  },
+  {
+    "id": "Francisco Javier Andrés Díaz Sánchez",
+    "nombre": "Francisco Javier Andrés Díaz Sánchez",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Franko Sebastián Ríos Alicera",
+    "nombre": "Franko Sebastián Ríos Alicera",
+    "cargo": "Analista de planificacion",
+    "id_jefatura": "HUGO JAVIER BAHAMÓNDEZ"
+  },
+  {
+    "id": "Gabriela Antonia Torres Campos",
+    "nombre": "Gabriela Antonia Torres Campos",
+    "cargo": "Diseñadora Staff Haka Honu",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Galiazzo Octavio Nicora Santana",
+    "nombre": "Galiazzo Octavio Nicora Santana",
+    "cargo": "DATA ANALYST",
+    "id_jefatura": "ELÍAS ANTONIO CABA"
+  },
+  {
+    "id": "Gladys Alejandra Hermosilla Martínez",
+    "nombre": "Gladys Alejandra Hermosilla Martínez",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Isabel Margarita Reyes Muñoz",
+    "nombre": "Isabel Margarita Reyes Muñoz",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Ítalo Eduardo Adasme Erazo",
+    "nombre": "Ítalo Eduardo Adasme Erazo",
+    "cargo": "Jefe SAC",
+    "id_jefatura": "AKASH DAVID HARGOON SAMTANI"
+  },
+  {
+    "id": "Javiera Etcheverry Fonck",
+    "nombre": "Javiera Etcheverry Fonck",
+    "cargo": "PRODUCT MANAGER TEXTIL HOMBRE",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Javiera Ignacia Castillo Muñoz",
+    "nombre": "Javiera Ignacia Castillo Muñoz",
+    "cargo": "DISEÑADOR GRAFICO",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Javiera Ignacia Mills Barrios",
+    "nombre": "Javiera Ignacia Mills Barrios",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Jessica Fabiola Reyes Sáez",
+    "nombre": "Jessica Fabiola Reyes Sáez",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Jhonatan Esteban Medel Romero",
+    "nombre": "Jhonatan Esteban Medel Romero",
+    "cargo": "PRODUCT OWNER ECOMMERCE",
+    "id_jefatura": "AKASH DAVID HARGOON SAMTANI"
+  },
+  {
+    "id": "Jorge Andrés Lagos Vargas",
+    "nombre": "Jorge Andrés Lagos Vargas",
+    "cargo": "Lider de operarios de Inventario",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Jose Pedro Murillo Kohler",
+    "nombre": "Jose Pedro Murillo Kohler",
+    "cargo": "CATEGORY MANAGER",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Josselyn Lissette Rozas Oportus",
+    "nombre": "Josselyn Lissette Rozas Oportus",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Juanita Paz Tello Aros",
+    "nombre": "Juanita Paz Tello Aros",
+    "cargo": "Diseñaadora Staff Lippi",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Juan Manuel Torres Cvjetkovic",
+    "nombre": "Juan Manuel Torres Cvjetkovic",
+    "cargo": "DATA ENGINEER",
+    "id_jefatura": "ELÍAS ANTONIO CABA"
+  },
+  {
+    "id": "Juan Pablo Silva Retamales",
+    "nombre": "Juan Pablo Silva Retamales",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Kimberly Marcela Valenzuela Koren",
+    "nombre": "Kimberly Marcela Valenzuela Koren",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Lía Catalina Bórquez Vergara",
+    "nombre": "Lía Catalina Bórquez Vergara",
+    "cargo": "ADMINISTRATIVA SAC",
+    "id_jefatura": "ÍTALO EDUARDO ADASME"
+  },
+  {
+    "id": "Lorenzo Ignacio Pavez Muñoz",
+    "nombre": "Lorenzo Ignacio Pavez Muñoz",
+    "cargo": "Operario de Inventario",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Lucero Aracely Quintanilla Rojas",
+    "nombre": "Lucero Aracely Quintanilla Rojas",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Luciano Leandro Ruiz Mancilla",
+    "nombre": "Luciano Leandro Ruiz Mancilla",
+    "cargo": "APOYO MULTIFUNCIONAL",
+    "id_jefatura": "KAREN DANIELA DIAZ"
+  },
+  {
+    "id": "Margareht Lisbeht Blest Matus",
+    "nombre": "Margareht Lisbeht Blest Matus",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "María Elena Bahamonde Saldivia",
+    "nombre": "María Elena Bahamonde Saldivia",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Maria Ignacia Donoso Brito",
+    "nombre": "Maria Ignacia Donoso Brito",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "María Jesús Véliz Fariña",
+    "nombre": "María Jesús Véliz Fariña",
+    "cargo": "ANALISTA DE INVENTARIO",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Maria Laura Chang Calzadilla",
+    "nombre": "Maria Laura Chang Calzadilla",
+    "cargo": "ASISTENTE DE COBRANZA",
+    "id_jefatura": "CARLOS ENRIQUE VALENZUELA"
+  },
+  {
+    "id": "Maximiliano Andrés Walther Sotta",
+    "nombre": "Maximiliano Andrés Walther Sotta",
+    "cargo": "BRAND MANAGER VULCANO",
+    "id_jefatura": "PABLO GAETE"
+  },
+  {
+    "id": "Melany Haydee Caceres Ibarra",
+    "nombre": "Melany Haydee Caceres Ibarra",
+    "cargo": "ASISTENTE DE COBRANZA",
+    "id_jefatura": "CARLOS ENRIQUE VALENZUELA"
+  },
+  {
+    "id": "Michelle Arleth Del pino Escalona",
+    "nombre": "Michelle Arleth Del pino Escalona",
+    "cargo": "Diseñadora Textil",
+    "id_jefatura": "MACARENA SOLEDAD DELGADO"
+  },
+  {
+    "id": "Millaray Antonia Toro Gonzalez",
+    "nombre": "Millaray Antonia Toro Gonzalez",
+    "cargo": "Asistente depto de personal",
+    "id_jefatura": "GLADYS REBECA FICA"
+  },
+  {
+    "id": "Mónica Eliette Véliz Zepeda",
+    "nombre": "Mónica Eliette Véliz Zepeda",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Monserrat Dominike Vejar Solar",
+    "nombre": "Monserrat Dominike Vejar Solar",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Nicole Andrea Follert Delgado",
+    "nombre": "Nicole Andrea Follert Delgado",
+    "cargo": "Especialista de Catalogo",
+    "id_jefatura": "AKASH DAVID HARGOON SAMTANI"
+  },
+  {
+    "id": "Pamela Alejandra Vilches Ivelic",
+    "nombre": "Pamela Alejandra Vilches Ivelic",
+    "cargo": "DISEÑADORA GRAFICA SENIOR",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Patricio Alberto Ponce Torres",
+    "nombre": "Patricio Alberto Ponce Torres",
+    "cargo": "Subgerente de Operaciones y Plataforma",
+    "id_jefatura": "NICOLAS SIMON CERONI"
+  },
+  {
+    "id": "Paula Elizabeth Ojeda Rosas",
+    "nombre": "Paula Elizabeth Ojeda Rosas",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Paulina Alexandra Leiva Muñoz",
+    "nombre": "Paulina Alexandra Leiva Muñoz",
+    "cargo": "DISEÑADOR GRAFICO",
+    "id_jefatura": "RAFAEL IGNACIO SALINGER"
+  },
+  {
+    "id": "Rafael Ignacio Salinger Lisboa",
+    "nombre": "Rafael Ignacio Salinger Lisboa",
+    "cargo": "GERENTE DE MARKETING",
+    "id_jefatura": "FELIPE EDUARDO TELLECHEA"
+  },
+  {
+    "id": "Raul Andres Loayza Silva",
+    "nombre": "Raul Andres Loayza Silva",
+    "cargo": "Técnico en Soporte",
+    "id_jefatura": "PATRICIO ALBERTO PONCE"
+  },
+  {
+    "id": "Rodrigo Esteban Ulloa Valdebenito",
+    "nombre": "Rodrigo Esteban Ulloa Valdebenito",
+    "cargo": "PREVENCIONISTA DE RIESGOS",
+    "id_jefatura": "VICTOR ROBERTO SANTIBAÑEZ"
+  },
+  {
+    "id": "Rodrigo Mauricio Muñoz Herrada",
+    "nombre": "Rodrigo Mauricio Muñoz Herrada",
+    "cargo": "OPERARIO DE INVENTARIO",
+    "id_jefatura": "CARLOS ENRIQUE BALVOA"
+  },
+  {
+    "id": "Sebastián Andrés Sepúlveda Escalona",
+    "nombre": "Sebastián Andrés Sepúlveda Escalona",
+    "cargo": "Analista de planificacion",
+    "id_jefatura": "HUGO JAVIER BAHAMÓNDEZ"
+  },
+  {
+    "id": "Solange Angélica Martínez Díaz",
+    "nombre": "Solange Angélica Martínez Díaz",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Vanessa Catherine Mora Alvial",
+    "nombre": "Vanessa Catherine Mora Alvial",
+    "cargo": "PROMOTOR 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Víctor Ignacio Lagos Castillo",
+    "nombre": "Víctor Ignacio Lagos Castillo",
+    "cargo": "PROMOTOR (A) 30 HORAS",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  },
+  {
+    "id": "Victor Roberto Santibañez Celis",
+    "nombre": "Victor Roberto Santibañez Celis",
+    "cargo": "EXPERTO ENCARGADO DEL DEPTO. DE PREVENCION DE RIESGOS",
+    "id_jefatura": "JUAN FRANCISCO ABARCA"
+  },
+  {
+    "id": "Yasna Nohema Peña Burgos",
+    "nombre": "Yasna Nohema Peña Burgos",
+    "cargo": "PROMOTOR (A) MERCADERISTA",
+    "id_jefatura": "ALEXIS OMAR PERO"
+  }
+]

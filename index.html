@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organigrama Lippi Outdoor</title>
+  <!-- Cargar D3 desde CDN -->
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <!-- Script con los datos incrustados -->
+  <script src="embedded_data.js"></script>
+  <!-- Eliminado Google Identity Services -->
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica;
+      color: #E6EDF3;
+      /* Fondo tipo montaña mediante gradiente */
+      min-height: 100vh;
+      background: linear-gradient(180deg, #0a192f 0%, #102944 45%, #061221 100%);
+      overflow-x: hidden;
+    }
+    h1 {
+      margin: 0;
+      padding: 16px;
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+    #login-container, #chart-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 40px;
+    }
+    #chart-container {
+      width: 100%;
+      height: calc(100vh - 160px);
+      /* Permitir scroll si el organigrama es más grande que el contenedor */
+      overflow: auto;
+    }
+    #upload {
+      margin: 12px 0;
+    }
+    #search {
+      padding: 8px 12px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      color: #E6EDF3;
+      outline: none;
+      width: 240px;
+      margin-bottom: 12px;
+    }
+    #status {
+      margin-top: 12px;
+      font-size: 0.875rem;
+      opacity: 0.85;
+    }
+    /* Tarjeta de persona */
+  </style>
+</head>
+<body>
+  <h1>Organigrama TAB / Lippi Outdoor</h1>
+  <div id="login-container">
+    <!-- Contenedor de inicio de sesión manual por correo -->
+    <input
+      type="email"
+      id="emailInput"
+      placeholder="Correo @lippioutdoor.com"
+      style="
+        padding: 10px 14px;
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.08);
+        color: #E6EDF3;
+        outline: none;
+        width: 280px;
+        margin-bottom: 10px;
+      "
+    />
+    <button
+      id="loginButton"
+      style="
+        padding: 10px 20px;
+        border-radius: 16px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.1);
+        color: #E6EDF3;
+        cursor: pointer;
+        margin-bottom: 10px;
+      "
+    >Ingresar</button>
+  </div>
+
+  <!-- Área de mensajes de estado que permanece visible -->
+  <div id="status" style="text-align:center;margin-top:6px;font-size:0.875rem;opacity:0.85;"></div>
+  <div id="controls" style="display: none; margin: 16px; text-align: center;">
+    <input type="file" id="upload" accept=".json,.csv" />
+    <br />
+    <input type="text" id="search" placeholder="Buscar por nombre o cargo…" />
+  </div>
+  <div id="chart-container" style="display: none;"></div>
+
+  <script>
+    // Mostrar errores globales en la interfaz para depurar
+    window.addEventListener('error', function(event) {
+      const msg = event.message || 'Error desconocido';
+      setStatus('JS error: ' + msg, true);
+    });
+    // Datos de ejemplo por defecto. Si no se provee otro archivo o falla la carga del
+    // archivo de datos, este arreglo será utilizado como respaldo mínimo para
+    // renderizar un organigrama básico.  Para el organigrama real se carga
+    // automáticamente el archivo data.json en el evento DOMContentLoaded.
+    const defaultData = [
+      { id: "1", nombre: "Gerente General", cargo: "CEO", id_jefatura: null },
+      { id: "2", nombre: "Subgerencia", cargo: "Subgerente", id_jefatura: "1" }
+    ];
+    // Variables globales
+    let user = null;
+    let orgData = [];
+    // Variables para el árbol D3
+    let root;
+    let svg;
+    let i = 0;
+    const duration = 750;
+
+    // Mostrar mensajes en la interfaz
+    function setStatus(msg, error = false) {
+      const statusEl = document.getElementById('status');
+      statusEl.style.color = error ? '#ff5c5c' : '#9FB3C8';
+      statusEl.textContent = msg;
+    }
+
+    // Manejar inicio de sesión manual por correo
+    function manualLogin() {
+      const emailInput = document.getElementById('emailInput');
+      const email = (emailInput.value || '').trim().toLowerCase();
+      if (!email) {
+        setStatus('Ingresa tu correo.', true);
+        return;
+      }
+      if (!email.endsWith('@lippioutdoor.com')) {
+        setStatus('Acceso denegado: solo correos @lippioutdoor.com', true);
+        return;
+      }
+      // Si el dominio es correcto, continuar
+      user = { email: email };
+      setStatus(`Bienvenido, ${user.email}`);
+      // Ocultar formulario y mostrar controles/gráfico
+      document.getElementById('login-container').style.display = 'none';
+      document.getElementById('controls').style.display = 'block';
+      document.getElementById('chart-container').style.display = 'block';
+      // Renderizar el organigrama con los datos previamente cargados
+      try {
+        initializeChart();
+        // Dejar el mensaje de bienvenida como está sin sobreescribirlo
+      } catch (e) {
+        console.warn('Error al inicializar el organigrama:', e);
+        setStatus('Error al inicializar el organigrama: ' + (e && e.message ? e.message : e), true);
+      }
+    }
+
+    // Cargar JSON o CSV
+    async function loadData(urlOrFile) {
+      if (typeof urlOrFile === 'string') {
+        const response = await fetch(urlOrFile);
+        if (!response.ok) throw new Error('No se pudo cargar el archivo');
+        const ext = urlOrFile.split('.').pop().toLowerCase();
+        if (ext === 'json') {
+          orgData = await response.json();
+        } else if (ext === 'csv') {
+          const text = await response.text();
+          orgData = parseCSV(text);
+        }
+      } else {
+        // Archivo File del input
+        const file = urlOrFile;
+        const ext = file.name.split('.').pop().toLowerCase();
+        const text = await file.text();
+        if (ext === 'json') {
+          orgData = JSON.parse(text);
+        } else if (ext === 'csv') {
+          orgData = parseCSV(text);
+        }
+      }
+    }
+
+    // Parsear CSV a objetos {id,nombre,cargo,id_jefatura}
+    function parseCSV(csv) {
+      // Detectar automáticamente delimitador (',' o ';'). Tomar el que aparece más veces en la primera línea.
+      const lines = csv.trim().split(/\r?\n/);
+      if (lines.length === 0) return [];
+      const headerLine = lines[0];
+      // contar delimitadores
+      const countComma = (headerLine.match(/,/g) || []).length;
+      const countSemicolon = (headerLine.match(/;/g) || []).length;
+      const delimiter = countSemicolon > countComma ? ';' : ',';
+      const headers = headerLine.split(delimiter).map(h => h.trim());
+      return lines.slice(1).filter(row => row.trim()).map(row => {
+        const cols = row.split(delimiter);
+        const obj = {};
+        headers.forEach((h, i) => {
+          // Rellenar con null si faltan columnas
+          obj[h] = cols[i] ? cols[i].trim() : null;
+        });
+        return obj;
+      });
+    }
+
+    // Inicializar gráfico con el conjunto actual de datos y filtro opcional
+    function initializeChart() {
+      createTreeAndRender(orgData);
+    }
+
+    /**
+     * Construye el árbol jerárquico a partir de los datos planos y lo renderiza.
+     * @param {Array} data - Lista de objetos con id, nombre, cargo, id_jefatura
+     * @param {string} [filterValue] - Texto opcional para filtrar por nombre o cargo
+     */
+    function createTreeAndRender(data, filterValue = '') {
+      // Filtrar por búsqueda si corresponde
+      let filtered = data;
+      if (filterValue) {
+        const v = filterValue.toLowerCase();
+        // Construir mapa id -> registro para resolver ancestros
+        const idMap = new Map();
+        data.forEach(d => {
+          if (d.id) idMap.set(d.id, d);
+        });
+        const allowedIds = new Set();
+        data.forEach(d => {
+          const name = (d.nombre || '').toLowerCase();
+          const role = (d.cargo || '').toLowerCase();
+          if (name.includes(v) || role.includes(v)) {
+            // Incluir este nodo y sus ancestros
+            let current = d;
+            while (current) {
+              if (!allowedIds.has(current.id)) {
+                allowedIds.add(current.id);
+              }
+              const parentId = current.id_jefatura;
+              if (!parentId) break;
+              current = idMap.get(parentId);
+            }
+          }
+        });
+        filtered = data.filter(d => allowedIds.has(d.id));
+      }
+
+      // Construir jerarquía con d3.stratify
+      // Antes de estratificar, aseguramos que todas las referencias a id_jefatura
+      // existan en el conjunto de IDs. Si no existen, se asignan como null para
+      // que se ubiquen en la raíz y no generen errores.  Además, si quedan
+      // múltiples raíces, se crea un nodo artificial para agruparlas bajo un
+      // único ancestro y evitar el error "multiple roots".
+      const knownIds = new Set(data.map(d => d.id));
+      // Arreglo de copias de nodos con id de jefatura válido o null
+      let cleaned = filtered.map(d => {
+        const parent = d.id_jefatura;
+        return Object.assign({}, d, {
+          id_jefatura: parent && knownIds.has(parent) ? parent : null
+        });
+      });
+      // Si hay más de un nodo sin id_jefatura, añadir nodo raíz artificial
+      const topNodes = cleaned.filter(d => !d.id_jefatura);
+      if (topNodes.length > 1) {
+        const rootId = '__root__';
+        // reasignar los padres de topNodes al nodo raíz
+        cleaned = cleaned.map(d => {
+          if (!d.id_jefatura) return { ...d, id_jefatura: rootId };
+          return d;
+        });
+        // añadir nodo raíz
+        cleaned.push({ id: rootId, nombre: 'Empresa', cargo: '', id_jefatura: null });
+      }
+      const stratify = d3.stratify()
+        .id(d => d.id)
+        .parentId(d => d.id_jefatura || null);
+      try {
+        root = stratify(cleaned);
+      } catch (err) {
+        // Si falla la jerarquía (ej. padres faltantes), intentar sin filtrado usando data completo
+        console.warn('No se pudo construir jerarquía con filtrado, intentando con todos los datos:', err);
+        let cleanedAll = data.map(d => ({
+          ...d,
+          id_jefatura: d.id_jefatura && knownIds.has(d.id_jefatura) ? d.id_jefatura : null
+        }));
+        // aplicar también raíz artificial si múltiple
+        const topAll = cleanedAll.filter(d => !d.id_jefatura);
+        if (topAll.length > 1) {
+          const rootId2 = '__root__';
+          cleanedAll = cleanedAll.map(d => {
+            if (!d.id_jefatura) return { ...d, id_jefatura: rootId2 };
+            return d;
+          });
+          cleanedAll.push({ id: rootId2, nombre: 'Empresa', cargo: '', id_jefatura: null });
+        }
+        root = stratify(cleanedAll);
+      }
+      // Asignar propiedades de nombre y cargo en el nodo jerárquico
+      root.each(d => {
+        d.name = d.data.nombre || '';
+        d.role = d.data.cargo || '';
+      });
+      // Colapsar todo el árbol inicialmente, de modo que sólo la raíz sea visible.
+      collapse(root);
+
+      // Borrar cualquier gráfico existente y crear el nuevo SVG
+      const containerElement = document.getElementById('chart-container');
+      containerElement.innerHTML = '';
+      const width = containerElement.clientWidth;
+      const height = containerElement.clientHeight;
+      svg = d3.select(containerElement)
+        .append('svg')
+        .attr('width', width)
+        .attr('height', height)
+        .append('g')
+        .attr('transform', 'translate(40,20)');
+
+      // Inicializar posición raíz
+      root.x0 = height / 2;
+      root.y0 = 0;
+
+      // Renderizar
+      update(root);
+    }
+
+    /**
+     * Colapsa recursivamente los hijos de un nodo para que estén ocultos hasta que se haga clic.
+     * @param {Object} d - Nodo jerárquico de d3
+     */
+    function collapse(d) {
+      if (d.children) {
+        d._children = d.children;
+        d._children.forEach(collapse);
+        d.children = null;
+      }
+    }
+
+    /**
+     * Actualiza el gráfico para reflejar la estructura actual de `root`.
+     * @param {Object} source - Nodo desde el cual se inicia la transición
+     */
+    function update(source) {
+      const containerElement = document.getElementById('chart-container');
+      // Dimensiones base por nodo
+      const nodeHeight = 90;
+      const nodeWidth = 260;
+      // Calcular cuántos nodos hay por nivel (profundidad) y la profundidad máxima
+      const levelCounts = {};
+      root.each(d => {
+        levelCounts[d.depth] = (levelCounts[d.depth] || 0) + 1;
+      });
+      const maxNodesPerDepth = Math.max(...Object.values(levelCounts));
+      const maxDepth = root.height;
+      // Calcular anchura y altura del árbol en función de los nodos y su separación. Para un organigrama horizontal (raíz a la izquierda),
+      // usamos la profundidad como eje horizontal (x) y el número de nodos en cada nivel como eje vertical (y).
+      const computedWidth = (maxDepth + 1) * nodeWidth;
+      const computedHeight = maxNodesPerDepth * nodeHeight;
+      // Configurar el layout de árbol para asignar coordenadas x (horizontal) e y (vertical)
+      const treeLayout = d3.tree().size([computedHeight, computedWidth]);
+      treeLayout(root);
+      // Ajustar tamaño del SVG para que se vea completo o al menos llenar el contenedor
+      const marginX = 120;
+      const marginY = 60;
+      const svgWidth = Math.max(containerElement.clientWidth, computedWidth + marginX);
+      const svgHeight = Math.max(containerElement.clientHeight, computedHeight + marginY);
+      d3.select(containerElement).select('svg')
+        .attr('width', svgWidth)
+        .attr('height', svgHeight);
+      // Colocar el grupo raíz en el margen para que todo el árbol quede visible
+      svg.attr('transform', `translate(${marginX / 2},${marginY / 2})`);
+
+      // ********* NODES SECTION *********
+      const nodes = root.descendants();
+      // Utilizar el ID original de los datos (d.data.id) como clave para evitar colisiones o duplicados
+      const node = svg.selectAll('g.node')
+        .data(nodes, d => d.data && d.data.id ? d.data.id : (++i));
+
+      // Entrantes
+      const nodeEnter = node.enter().append('g')
+        .attr('class', 'node')
+        .attr('transform', d => `translate(${source.y0},${source.x0})`)
+        .on('click', function(event, d) {
+          // Toggle children on click
+          if (d.children) {
+            d._children = d.children;
+            d.children = null;
+          } else {
+            d.children = d._children;
+            d._children = null;
+          }
+          update(d);
+        });
+
+      // Rectángulo de fondo para cada nodo
+      nodeEnter.append('rect')
+        .attr('width', 220)
+        .attr('height', 70)
+        .attr('x', -110)
+        .attr('y', -35)
+        .attr('rx', 12)
+        .attr('ry', 12)
+        .attr('fill', 'rgba(255,255,255,0.06)')
+        .attr('stroke', 'rgba(255,255,255,0.14)')
+        .attr('stroke-width', 1);
+
+      // Nombre
+      nodeEnter.append('text')
+        .attr('dy', -5)
+        .attr('text-anchor', 'middle')
+        .attr('font-size', '14px')
+        .attr('font-weight', '700')
+        .attr('fill', '#E6EDF3')
+        .text(d => d.name);
+
+      // Cargo
+      nodeEnter.append('text')
+        .attr('dy', 15)
+        .attr('text-anchor', 'middle')
+        .attr('font-size', '12px')
+        .attr('fill', '#C9D6E3')
+        .text(d => d.role);
+
+      // Información adicional
+      nodeEnter.append('text')
+        .attr('dy', 32)
+        .attr('text-anchor', 'middle')
+        .attr('font-size', '10px')
+        .attr('fill', '#9FB3C8')
+        .text('(click para desplegar)');
+
+      // TRANSICIÓN NODES A SU NUEVA POSICIÓN
+      const nodeUpdate = nodeEnter.merge(node);
+      nodeUpdate.transition()
+        .duration(duration)
+        .attr('transform', d => `translate(${d.y},${d.x})`);
+
+      // Ocultar nodos salientes
+      const nodeExit = node.exit().transition()
+        .duration(duration)
+        .attr('transform', d => `translate(${source.y},${source.x})`)
+        .remove();
+
+      // ********* LINKS SECTION *********
+      const link = svg.selectAll('path.link')
+        .data(root.links(), d => d.target && d.target.data && d.target.data.id ? d.target.data.id : null);
+
+      // Entrantes
+      const linkEnter = link.enter().insert('path', 'g')
+        .attr('class', 'link')
+        .attr('d', d => diagonal({ source: { x: source.x0, y: source.y0 }, target: { x: source.x0, y: source.y0 } }))
+        .attr('fill', 'none')
+        .attr('stroke', '#8DA3C0')
+        .attr('stroke-width', 1.5);
+
+      // TRANSICIÓN LINKS A SU NUEVA POSICIÓN
+      const linkUpdate = linkEnter.merge(link);
+      linkUpdate.transition()
+        .duration(duration)
+        .attr('d', d => diagonal(d));
+
+      // Ocultar links salientes
+      const linkExit = link.exit().transition()
+        .duration(duration)
+        .attr('d', d => diagonal({ source: { x: source.x, y: source.y }, target: { x: source.x, y: source.y } }))
+        .remove();
+
+      // Almacenar posiciones antiguas para transición
+      nodes.forEach(d => {
+        d.x0 = d.x;
+        d.y0 = d.y;
+      });
+    }
+
+    /**
+     * Calcula la curva para enlazar dos nodos
+     */
+    /**
+     * Calcula la curva para enlazar dos nodos. Esta versión soporta tanto la orientación
+     * horizontal como vertical.  Para orientación vertical (raíz arriba), las
+     * coordenadas x representan el eje horizontal y y el eje vertical.  Se crea
+     * una curva de Bézier con dos puntos de control para suavizar la línea.
+     * @param {Object} d - Objeto con source y target, cada uno con x e y
+     */
+    function diagonal(d) {
+      // Para orientación horizontal, utilizamos y como eje horizontal y x como vertical
+      return `M${d.source.y},${d.source.x}
+              C${(d.source.y + d.target.y) / 2},${d.source.x}
+               ${(d.source.y + d.target.y) / 2},${d.target.x}
+               ${d.target.y},${d.target.x}`;
+    }
+
+    // Escuchar eventos de búsqueda para filtrar
+    document.getElementById('search').addEventListener('input', function(e) {
+      const value = e.target.value.trim();
+      createTreeAndRender(orgData, value);
+    });
+
+    // Manejar carga de archivo: carga el JSON/CSV y vuelve a renderizar
+    document.getElementById('upload').addEventListener('change', async function(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        await loadData(file);
+        // Una vez cargados los datos, renderiza el organigrama completo sin filtro
+        createTreeAndRender(orgData);
+      } catch (err) {
+        alert('Error leyendo archivo: ' + err.message);
+      }
+    });
+
+    // Preload data before login.  En lugar de cargar un archivo data.json, utilizamos
+    // la variable global `embeddedData` definida en embedded_data.js.  Si no existe
+    // o está vacía, se usará defaultData como respaldo.  Luego configuramos el
+    // botón de login.
+    window.addEventListener('DOMContentLoaded', () => {
+      if (typeof embeddedData !== 'undefined' && Array.isArray(embeddedData) && embeddedData.length > 0) {
+        orgData = embeddedData;
+      } else {
+        orgData = defaultData;
+      }
+      const loginBtn = document.getElementById('loginButton');
+      if (loginBtn) {
+        loginBtn.addEventListener('click', manualLogin);
+      }
+    });
+
+      /**
+       * Versión vertical de la función update. Esta variante posiciona la raíz en la
+       * parte superior y las ramas se despliegan hacia abajo, ajustando
+       * automáticamente el tamaño del SVG en función de las dimensiones del árbol.
+       * Se divide el nombre en varias líneas cuando es demasiado largo y
+       * mantiene el mismo estilo que la versión horizontal.
+       * @param {Object} source - Nodo desde el cual se inicia la transición
+       */
+      function updateVertical(source) {
+        const containerElement = document.getElementById('chart-container');
+        const nodeWidth = 260;
+        const nodeHeight = 80;
+        const hSpacing = 40;
+        const vSpacing = 60;
+        // Diseñar árbol con nodeSize: ancho (x) -> horizontal, alto (y) -> vertical
+        const treeLayout = d3.tree().nodeSize([nodeWidth + hSpacing, nodeHeight + vSpacing]);
+        treeLayout(root);
+        // Calcular límites
+        let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+        root.each(d => {
+          if (d.x < minX) minX = d.x;
+          if (d.x > maxX) maxX = d.x;
+          if (d.y < minY) minY = d.y;
+          if (d.y > maxY) maxY = d.y;
+        });
+        const margin = 60;
+        const width = maxX - minX + nodeWidth + margin;
+        const height = maxY - minY + nodeHeight + margin;
+        // Ajustar tamaño del SVG
+        d3.select(containerElement).select('svg')
+          .attr('width', Math.max(containerElement.clientWidth, width))
+          .attr('height', Math.max(containerElement.clientHeight, height));
+        // Calcular offsets para centrar
+        const offsetX = (nodeWidth + margin) / 2 - minX;
+        const offsetY = (nodeHeight + margin) / 2 - minY;
+        svg.attr('transform', `translate(${offsetX},${offsetY})`);
+        // Dibujo de nodos
+        const nodes = root.descendants();
+        const nodeSelection = svg.selectAll('g.node')
+          .data(nodes, d => d.data && d.data.id ? d.data.id : (++i));
+        const nodeEnter = nodeSelection.enter().append('g')
+          .attr('class', 'node')
+          .attr('transform', d => `translate(${source.x0},${source.y0})`)
+          .on('click', function(event, d) {
+            if (d.children) {
+              d._children = d.children;
+              d.children = null;
+            } else {
+              d.children = d._children;
+              d._children = null;
+            }
+            updateVertical(d);
+          });
+        // Fondo
+        nodeEnter.append('rect')
+          .attr('width', nodeWidth)
+          .attr('height', nodeHeight)
+          .attr('x', -nodeWidth / 2)
+          .attr('y', -nodeHeight / 2)
+          .attr('rx', 12)
+          .attr('ry', 12)
+          .attr('fill', 'rgba(255,255,255,0.06)')
+          .attr('stroke', 'rgba(255,255,255,0.14)')
+          .attr('stroke-width', 1);
+        // Nombre
+        nodeEnter.append('text')
+          .attr('dy', -10)
+          .attr('text-anchor', 'middle')
+          .attr('font-size', '14px')
+          .attr('font-weight', '700')
+          .attr('fill', '#E6EDF3')
+          .each(function(d) {
+            const text = d.name || '';
+            const maxChars = 28;
+            const t = d3.select(this);
+            if (text.length > maxChars) {
+              let cur = text;
+              let first = true;
+              while (cur.length > maxChars) {
+                const part = cur.slice(0, maxChars);
+                t.append('tspan')
+                  .attr('x', 0)
+                  .attr('dy', first ? 0 : 14)
+                  .text(part);
+                cur = cur.slice(maxChars);
+                first = false;
+              }
+              t.append('tspan')
+                .attr('x', 0)
+                .attr('dy', first ? 0 : 14)
+                .text(cur);
+            } else {
+              t.text(text);
+            }
+          });
+        // Cargo
+        nodeEnter.append('text')
+          .attr('dy', 15)
+          .attr('text-anchor', 'middle')
+          .attr('font-size', '12px')
+          .attr('fill', '#C9D6E3')
+          .text(d => d.role);
+        // Instrucción
+        nodeEnter.append('text')
+          .attr('dy', 30)
+          .attr('text-anchor', 'middle')
+          .attr('font-size', '10px')
+          .attr('fill', '#9FB3C8')
+          .text('(clic para desplegar)');
+        // Actualizar posiciones
+        const nodeUpdate = nodeEnter.merge(nodeSelection);
+        nodeUpdate.transition()
+          .duration(duration)
+          .attr('transform', d => `translate(${d.x},${d.y})`);
+        // Salida
+        nodeSelection.exit().transition()
+          .duration(duration)
+          .attr('transform', d => `translate(${source.x},${source.y})`)
+          .remove();
+        // Enlaces
+        const links = root.links();
+        const linkSelection = svg.selectAll('path.link')
+          .data(links, d => d.target && d.target.data && d.target.data.id ? d.target.data.id : null);
+        const linkEnter = linkSelection.enter().insert('path', 'g')
+          .attr('class', 'link')
+          .attr('d', d => diagonal({ source: { x: source.x0, y: source.y0 }, target: { x: source.x0, y: source.y0 } }))
+          .attr('fill', 'none')
+          .attr('stroke', '#8DA3C0')
+          .attr('stroke-width', 1.5);
+        linkEnter.merge(linkSelection).transition()
+          .duration(duration)
+          .attr('d', d => diagonal({ source: { x: d.source.x, y: d.source.y }, target: { x: d.target.x, y: d.target.y } }));
+        linkSelection.exit().transition()
+          .duration(duration)
+          .attr('d', d => diagonal({ source: { x: source.x, y: source.y }, target: { x: source.x, y: source.y } }))
+          .remove();
+        // Guardar posiciones
+        nodes.forEach(d => {
+          d.x0 = d.x;
+          d.y0 = d.y;
+        });
+      }
+      // Usar la versión vertical en lugar de la mejorada horizontal
+      update = updateHorizontal;
+
+      /**
+       * Función de actualización para la vista horizontal del organigrama. En
+       * esta orientación, la raíz se ubica en el lado izquierdo y las ramas se
+       * expanden hacia la derecha. Calcula dinámicamente el tamaño del SVG
+       * según la extensión del árbol y divide nombres largos en varias
+       * líneas para que no se desborden del nodo.
+       * @param {Object} source - Nodo desde el cual se inicia la transición
+       */
+      function updateHorizontal(source) {
+        const containerElement = document.getElementById('chart-container');
+        const nodeWidth = 260;
+        const nodeHeight = 80;
+        const hSpacing = 40;
+        const vSpacing = 50;
+        // Orientación horizontal: dimensión de filas (vertical) y columnas (horizontal)
+        const treeLayout = d3.tree().nodeSize([nodeHeight + vSpacing, nodeWidth + hSpacing]);
+        treeLayout(root);
+        // Calcular extents
+        let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+        root.each(d => {
+          if (d.x < minX) minX = d.x;
+          if (d.x > maxX) maxX = d.x;
+          if (d.y < minY) minY = d.y;
+          if (d.y > maxY) maxY = d.y;
+        });
+        const margin = 60;
+        const width = maxY - minY + nodeWidth + margin;
+        const height = maxX - minX + nodeHeight + margin;
+        d3.select(containerElement).select('svg')
+          .attr('width', Math.max(containerElement.clientWidth, width))
+          .attr('height', Math.max(containerElement.clientHeight, height));
+        const offsetX = (nodeWidth + margin) / 2 - minY;
+        const offsetY = (nodeHeight + margin) / 2 - minX;
+        svg.attr('transform', `translate(${offsetX},${offsetY})`);
+        // Nodos
+        const nodes = root.descendants();
+        const nodeSelection = svg.selectAll('g.node')
+          .data(nodes, d => d.data && d.data.id ? d.data.id : (++i));
+        const nodeEnter = nodeSelection.enter().append('g')
+          .attr('class', 'node')
+          .attr('transform', d => `translate(${source.y0},${source.x0})`)
+          .on('click', function(event, d) {
+            if (d.children) {
+              d._children = d.children;
+              d.children = null;
+            } else {
+              d.children = d._children;
+              d._children = null;
+            }
+            updateHorizontal(d);
+          });
+        nodeEnter.append('rect')
+          .attr('width', nodeWidth)
+          .attr('height', nodeHeight)
+          .attr('x', -nodeWidth / 2)
+          .attr('y', -nodeHeight / 2)
+          .attr('rx', 12)
+          .attr('ry', 12)
+          .attr('fill', 'rgba(255,255,255,0.06)')
+          .attr('stroke', 'rgba(255,255,255,0.14)')
+          .attr('stroke-width', 1);
+        nodeEnter.append('text')
+          .attr('dy', -10)
+          .attr('text-anchor', 'middle')
+          .attr('font-size', '14px')
+          .attr('font-weight', '700')
+          .attr('fill', '#E6EDF3')
+          .each(function(d) {
+            const text = d.name || '';
+            const maxChars = 28;
+            const t = d3.select(this);
+            if (text.length > maxChars) {
+              let cur = text;
+              let first = true;
+              while (cur.length > maxChars) {
+                const part = cur.slice(0, maxChars);
+                t.append('tspan')
+                  .attr('x', 0)
+                  .attr('dy', first ? 0 : 14)
+                  .text(part);
+                cur = cur.slice(maxChars);
+                first = false;
+              }
+              t.append('tspan')
+                .attr('x', 0)
+                .attr('dy', first ? 0 : 14)
+                .text(cur);
+            } else {
+              t.text(text);
+            }
+          });
+        nodeEnter.append('text')
+          .attr('dy', 15)
+          .attr('text-anchor', 'middle')
+          .attr('font-size', '12px')
+          .attr('fill', '#C9D6E3')
+          .text(d => d.role);
+        nodeEnter.append('text')
+          .attr('dy', 30)
+          .attr('text-anchor', 'middle')
+          .attr('font-size', '10px')
+          .attr('fill', '#9FB3C8')
+          .text('(clic para desplegar)');
+        const nodeUpdate = nodeEnter.merge(nodeSelection);
+        nodeUpdate.transition()
+          .duration(duration)
+          .attr('transform', d => `translate(${d.y},${d.x})`);
+        nodeSelection.exit().transition()
+          .duration(duration)
+          .attr('transform', d => `translate(${source.y},${source.x})`)
+          .remove();
+        // Enlaces
+        const links = root.links();
+        const linkSelection = svg.selectAll('path.link')
+          .data(links, d => d.target && d.target.data && d.target.data.id ? d.target.data.id : null);
+        const linkEnter = linkSelection.enter().insert('path', 'g')
+          .attr('class', 'link')
+          .attr('d', d => diagonal({ source: { x: source.x0, y: source.y0 }, target: { x: source.x0, y: source.y0 } }))
+          .attr('fill', 'none')
+          .attr('stroke', '#8DA3C0')
+          .attr('stroke-width', 1.5);
+        linkEnter.merge(linkSelection).transition()
+          .duration(duration)
+          .attr('d', d => diagonal({ source: { x: d.source.x, y: d.source.y }, target: { x: d.target.x, y: d.target.y } }));
+        linkSelection.exit().transition()
+          .duration(duration)
+          .attr('d', d => diagonal({ source: { x: source.x, y: source.y }, target: { x: source.x, y: source.y } }))
+          .remove();
+        nodes.forEach(d => {
+          d.x0 = d.x;
+          d.y0 = d.y;
+        });
+      }
+  </script>
+</body>
+</html>
